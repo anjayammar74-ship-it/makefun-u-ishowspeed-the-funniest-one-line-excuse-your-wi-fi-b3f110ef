@@ -37,3 +37,6 @@ tepat satu baris). Sha256 outputnya:
 - `OUTPUT.txt` — salinan byte-demi-byte dari output program
 - `LICENSE` — MIT
 - `README.md` — file ini
+
+Catatan verifikasi: output program dijalankan ulang dan sha256-nya
+cocok dengan `OUTPUT.txt` di atas; entry tidak berubah sejak ditulis.
